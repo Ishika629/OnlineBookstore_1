@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Books - BookVerse</title>
+  <style>
+    body {
+      background-color: #f8f8ff;
+      font-family: "Segoe UI", sans-serif;
+      color: #333;
+      margin: 0;
+    }
+    header {
+      background-color: #4b0082;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .book-list {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 30px;
+    }
+    .book {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      width: 200px;
+      text-align: center;
+      background-color: #fff;
+      padding: 10px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+    .book img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .book h3 {
+      color: #4b0082;
+      margin: 10px 0 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #4b0082;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Book Collection</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="book-list">
+    <div class="book">
+      <img src="https://images-eu.ssl-images-amazon.com/images/I/81JJPDNlxSL._AC_UL210_SR210,210_.jpg" width="50" height="100">
+      <h3>The Silent Patient</h3>
+      <p>by Alex Michaelides</p>
+      <p>₹499</p>
+    </div>
+
+    <div class="book">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Atomic_habits.jpg" width="50" height="100">
+      <h3>Atomic Habits</h3>
+      <p>by James Clear</p>
+      <p>₹599</p>
+    </div>
+
+    <div class="book">
+      <img src="https://variety.com/wp-content/uploads/2024/08/it-ends-with-us-collectors-copy.jpg?w=578" width="50" height="100">
+      <h3>It Ends With Us</h3>
+      <p>by Colleen Hoover</p>
+      <p>₹399</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Explore more at BookVerse!</p>
+  </footer>
+</body>
+</html>
